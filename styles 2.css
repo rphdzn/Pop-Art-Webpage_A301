@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+:root h1, h2{
+  color: white;
+  letter-spacing: 2px;
+}
+
+:root p{
+    color: white;
+    font-family: "SUSE Mono", sans-serif;
+    letter-spacing: .2px;
+}
+
+body{
+    background-color: rgb(17, 17, 19);
+}
+
+main, footer{
+    animation-duration: 1s;
+    animation-name: bodyOpacity;
+}
+
+@keyframes bodyOpacity {
+    0% {opacity: 0}
+    50% {opacity:0}
+    100% {opacity:100}
+}
+
+
+/* Header Section */
+header {
+    display: flex;
+    justify-content: center;
+    padding: 10px 10px 10px 10px;
+    margin: 0px;
+}
+
+header img{
+    max-width: 30vw;
+    min-width: 250px;
+    transition: .5s ease-in;
+}
+
+header img:hover{
+  transform: scale(1.05);
+  transition: .3s ease-in-out;
+}
+
+/* Nav Section */
+nav{
+    /*background-color: rgb(30, 69, 213);*/
+    background-image: linear-gradient(to bottom, rgb(57, 100, 255), rgb(30, 69, 213));
+    color: white;
+    padding: 2.5px 10px 2.5px 10px;
+}
+
+
+nav ul{
+    font-family: "SUSE Mono", sans-serif;
+    list-style-type: none;
+    text-align: center;
+    transition: color .3s ease-in;
+}
+
+nav li{
+    display: inline-block;
+    padding: 0px 1rem 0px 1rem;
+    border-radius: 10px;
+    transition: color .3s ease-in, background-color .3s ease-in;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover{
+    text-shadow: 0 0 5px rgb(227, 233, 255);
+    transition: text-shadow .3s ease-in-out;
+}
+
+/* Footer Section */
+footer{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+footer .logo{
+    padding: 10px 0px 0px 0px;
+    height: 70.48px;
+}
+
+.copyright > p{
+    padding-top: 20px;
+    padding-left: 10px;
+    align-content: baseline;
+}
+
+
+
+
+
+
+
+/* VISUAL TRENDS PAGE */
+
+.vtrends-section>h1{
+  font-family: "Epilogue", sans-serif;
+}
+
+.vtrends-section {
+  display: flex;
+  flex-direction: column;
+  margin: 50px 60px;
+  padding: 60px 100px;
+  background-image: linear-gradient(to bottom, rgb(21, 101, 162), rgb(146, 70, 222));
+  margin-bottom: 20px;
+  border-radius: 30px;
+}
+
+.vtrends-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 20px;
+}
+
+.vtrends {
+  flex: 1;
+  max-width: 33%;
+  border-radius: 20px;
+  background-color: #1a1a1a;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+.vtrends img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
+
+
+/* === IMAGE HOVER EFFECT === */
+
+.vtrends {
+  position: relative;
+  overflow: hidden;
+}
+
+.vtrends::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(0px);
+  transition: all 0.4s ease;
+  border-radius: 20px;
+}
+
+/* Smooth zoom effect */
+.vtrends img {
+  transition: transform 0.4s ease;
+}
+
+.vtrends:hover img {
+  transform: scale(1.05);
+}
+
+/* === RESPONSIVENESS === */
+@media (max-width: 900px) {
+  .vtrends-container {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .vtrends {
+    max-width: 48%;
+  }
+}
+
+@media (max-width: 600px) {
+  .vtrends-container {
+    flex-direction: column;
+  }
+
+  .vtrends {
+    max-width: 100%;
+  }
+}
+
+
+
+
+
+
+
+/* TYPO AND COLOR PAGE */
+
+.fonts>h1{
+  font-family: "Epilogue", sans-serif;
+}
+
+.colorpalette>h1,h2{
+  font-family: "Epilogue", sans-serif;
+}
+.colorpalette, .fonts {
+  margin: 50px 60px 0px;
+  padding: 10px 50px;
+}
+
+.futuristicChrome {
+  display: flex;
+  height: 10rem;
+  background-image: linear-gradient(to right, #B0ACB0, #E2DDDF, #85EBD9, #3D898D, #2F404D);
+  border-radius: 30px
+}
+
+.cyberNeon {
+  display: flex;
+  height: 10rem;
+  background-image: linear-gradient(to right, #F72585, #7209B7, #3A0CA3, #4361EE, #4CC9F0);
+  border-radius: 30px
+}
+
+.synthWave {
+  display: flex;
+  height: 10rem;
+  background-image: linear-gradient(to right, #FF007F, #7A00FF, #00FFF0, #0F2027, #FF6B00);
+  border-radius: 30px
+}
+
+.colorpalette div{
+  transition: .5s ease-in-out;
+}
+
+.colorpalette div:hover{
+  transform: scale(1.1);
+  transition: .5s ease-in-out;
+}
+
+.fonts_container {
+  display: flex;
+  gap: 50px;
+}
+
+.Orbtitron h2, p{
+  font-family: "Orbitron", sans-serif;
+}

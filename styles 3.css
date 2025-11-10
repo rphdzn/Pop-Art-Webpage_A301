@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root h1, h2{
+    letter-spacing: 2px;
+}
+
+:root p{
+    color: white;
+}
+
+body{
+    background-color: rgb(17, 17, 19);
+}
+
+main, footer{
+    animation-duration: 1s;
+    animation-name: bodyOpacity;
+}
+
+@keyframes bodyOpacity {
+    0% {opacity: 0}
+    50% {opacity:0}
+    100% {opacity:100}
+}
+
+
+/* Header Section */
+header {
+    display: flex;
+    justify-content: center;
+    padding: 10px 10px 10px 10px;
+    margin: 0px;
+}
+
+header img{
+    max-width: 30vw;
+    min-width: 250px;
+    transition: .5s ease-in;
+}
+
+header img:hover{
+  transform: scale(1.05);
+  transition: .3s ease-in-out;
+}
+
+/* Nav Section */
+nav{
+    /*background-color: rgb(30, 69, 213);*/
+    background-image: linear-gradient(to bottom, rgb(57, 100, 255), rgb(30, 69, 213));
+    color: white;
+    padding: 2.5px 10px 2.5px 10px;
+}
+
+
+nav ul{
+    font-family: "SUSE Mono", sans-serif;
+    list-style-type: none;
+    text-align: center;
+    transition: color .3s ease-in;
+}
+
+nav li{
+    display: inline-block;
+    padding: 0px 1rem 0px 1rem;
+    border-radius: 10px;
+    transition: color .3s ease-in, background-color .3s ease-in;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover{
+    text-shadow: 0 0 5px rgb(227, 233, 255);
+    transition: text-shadow .3s ease-in-out;
+}
+
+/* Main Section */
+
+main h1, h2{
+    color: rgb(255, 255, 255) ;
+}
+
+.section_1{
+    display: flex;
+    justify-content: center;
+}
+
+.section_1 article{
+    background-color:rgb(240, 237, 210);
+    background-image: url(images/noodles.jpg); background-size: cover; background-blend-mode: multiply;
+    max-width: 1050px;
+    min-width: 0px;
+    padding: 10px 10px 10px 20px;
+    margin: 10px 10px 10px 10px;
+    border-radius: 7px;
+    transition: .2s ease-in;
+}
+
+.section_1 p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: white;
+}
+
+.section_1 img {
+    justify-content: center;
+    margin: 10px 10px 10px 10px;
+    max-width: 900px;
+    border-radius: 10px;
+}
+
+.section_2{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+    
+}
+
+.article1, .article2, .article3{
+    background-color:rgb(227, 224, 198);
+    max-width: 325px;
+    min-width: 0px;
+    padding: 0px 10px 0px 10px;
+    margin: 5px 5px 5px 5px;
+    border-radius: 5px;
+    transition: .2s ease-in;
+}
+
+.section_2 p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.section_1 article:hover{
+    background-color: rgba(61, 60, 52, 0.812);
+    box-shadow: 0px 0px 5px 1px rgb(194, 192, 176);
+    transition: .2s ease-in;
+}
+
+
+.section_2 article:hover{
+    background-color: rgb(250, 247, 223);
+    box-shadow: 0px 0px 5px 1px rgb(194, 192, 176);
+    transition: .2s ease-in;
+}
+
+/* Footer Section */
+footer{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+footer .logo{
+    padding: 10px 0px 0px 0px;
+    height: 70.48px;
+}
+
+.copyright > p{
+    padding-top: 20px;
+    padding-left: 10px;
+    align-content: baseline;
+}
+
+
+
+
+
+/* TYPO AND COLOR PAGE */
+
+.fonts>h1{
+  font-family: "Epilogue", sans-serif;
+}
+
+.colorpalette>h1,h2{
+  font-family: "Epilogue", sans-serif;
+}
+.colorpalette, .fonts {
+  margin: 50px 60px 0px;
+  padding: 10px 50px;
+}
+
+.futuristicChrome {
+  display: flex;
+  height: 10rem;
+  background-image: linear-gradient(to right, #B0ACB0, #E2DDDF, #85EBD9, #3D898D, #2F404D);
+  border-radius: 30px
+}
+
+.cyberNeon {
+  display: flex;
+  height: 10rem;
+  background-image: linear-gradient(to right, #F72585, #7209B7, #3A0CA3, #4361EE, #4CC9F0);
+  border-radius: 30px
+}
+
+.synthWave {
+  display: flex;
+  height: 10rem;
+  background-image: linear-gradient(to right, #FF007F, #7A00FF, #00FFF0, #0F2027, #FF6B00);
+  border-radius: 30px
+}
+
+.colorpalette div{
+  transition: .5s ease-in-out;
+}
+
+.colorpalette div:hover{
+  transform: scale(1.1);
+  transition: .5s ease-in-out;
+}
+
+/* FONTS */
+.fonts_container {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  min-width: 250px;
+  padding: 10px 10px 10px 10px;
+}
+
+.fonts_container h2{
+  font-size: 50px;
+  text-align: center;
+  transition: .25s ease-in-out;
+}
+
+.fonts_container p{
+  font-size: 25px;
+
+}
+
+.orbitron h2, p{
+  font-family: "Orbitron", sans-serif;
+}
+.spaceMono h2, p{
+  font-family: "Space Mono", monospace;
+}
+
+.fonts_container h2:hover{
+  transform: scale(1.2);
+  transition: .25s ease-in-out;
+}
